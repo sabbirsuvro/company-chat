@@ -32,9 +32,9 @@ php artisan db:seed --class="SabbirAhmed\CompanyChat\Database\Seeders\CompanyCha
 
 | Route | Purpose |
 | :--- | :--- |
-| `/company-chat/admin/faqs` | প্রশ্ন-উত্তর (Q&A), কি-ওয়ার্ড এবং Preset বাটন CRUD |
-| `/company-chat/admin/settings` | চ্যাটবটের নাম, ওয়েলকাম মেসেজ, কালার, উইজেট অন/অফ ও Google Fallback সেটিংস |
-| `/company-chat/ask` | ফ্রন্টএন্ড চ্যাট উইজেটের `POST` API এন্ডপয়েন্ট |
+| `<a href="{{ route('companychat.admin.faqs') }}">Chat FAQs</a>` | প্রশ্ন-উত্তর (Q&A), কি-ওয়ার্ড এবং Preset বাটন CRUD |
+| `<a href="{{ route('companychat.admin.settings') }}">Chat Settings</a>` | চ্যাটবটের নাম, ওয়েলকাম মেসেজ, কালার, উইজেট অন/অফ ও Google Fallback সেটিংস |
+<!-- | `/company-chat/ask` | ফ্রন্টএন্ড চ্যাট উইজেটের `POST` API এন্ডপয়েন্ট | -->
 
 > **নিরাপত্তা টিপস:** প্রোডাকশনে `/company-chat/admin/*` রাউটগুলোর সামনে আপনার প্রজেক্টের Auth/Admin Middleware যুক্ত করে নেবেন।
 
@@ -61,9 +61,6 @@ git push -u origin main
 git tag v1.0.0
 git push origin v1.0.0
 ```
-
-এরপর [packagist.org](https://packagist.org/)-এ লগইন করে **Submit**-এ আপনার GitHub রিপোজিটরি URL দিয়ে সাবমিট করুন।
-
 ---
 
 ## Author
