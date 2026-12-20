@@ -1,0 +1,29 @@
+{
+    "name": "sabbirahmed/company-chat",
+    "description": "Ready-to-use floating company knowledge base chatbot for Laravel",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sabbir Ahmed"
+        }
+    ],
+    "require": {
+        "php": "^8.1|^8.2|^8.3|^8.4",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SabbirAhmed\\CompanyChat\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SabbirAhmed\\CompanyChat\\CompanyChatServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
